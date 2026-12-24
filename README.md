@@ -1,6 +1,10 @@
 # Anti-Stock Image Search Filter
 
-A lightweight userscript that hides image-search results from known stock libraries, watermarked previews, and clearly labelled promotional cards. It recognises English and Russian labels and supports dynamically loaded results.
+Fed up with stock-photo spam and rubbish cluttering your image searches?
+
+This userscript hides stock-photo results, watermarked previews, adverts and other unwanted clutter, leaving you with cleaner image-search results.
+
+Supports Google Images, Bing Images, DuckDuckGo Images and Yandex Images. Recognises both English and Russian stock-photo labels.
 
 ## Supported search engines
 
